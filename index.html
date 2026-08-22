@@ -1,68 +1,19 @@
 <!DOCTYPE html>
-<html lang="th">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ระบบแจ้งงาน IT | IFS</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="topbar">
-    <h1>🛠️ ระบบแจ้งงาน IT</h1>
-    <span class="subtitle">IFS Facility Services</span>
-  </header>
-
-  <main class="container">
-    <!-- ฟอร์มแจ้งงาน -->
-    <section class="card">
-      <h2>แจ้งงานใหม่</h2>
-      <div class="form-grid">
-        <label>
-          หัวข้อ
-          <input type="text" id="title" placeholder="เช่น เครื่องพิมพ์ชั้น 3 ใช้ไม่ได้">
-        </label>
-        <label>
-          ผู้แจ้ง
-          <input type="text" id="reporter" placeholder="ชื่อผู้แจ้ง">
-        </label>
-        <label>
-          ความสำคัญ
-          <select id="priority">
-            <option value="low">ต่ำ</option>
-            <option value="medium" selected>ปานกลาง</option>
-            <option value="high">สูง</option>
-          </select>
-        </label>
-        <label class="full">
-          รายละเอียด
-          <textarea id="detail" rows="3" placeholder="อธิบายปัญหา..."></textarea>
-        </label>
-      </div>
-      <button id="addBtn" class="btn-primary">+ เพิ่มงาน</button>
-    </section>
-
-    <!-- สรุปยอด -->
-    <section class="stats">
-      <div class="stat"><span id="statOpen">0</span> รอดำเนินการ</div>
-      <div class="stat"><span id="statDone">0</span> เสร็จแล้ว</div>
-      <div class="stat"><span id="statAll">0</span> ทั้งหมด</div>
-    </section>
-
-    <!-- รายการงาน -->
-    <section class="card">
-      <div class="list-head">
-        <h2>รายการงาน</h2>
-        <div class="filters">
-          <button class="chip active" data-filter="all">ทั้งหมด</button>
-          <button class="chip" data-filter="open">รอดำเนินการ</button>
-          <button class="chip" data-filter="done">เสร็จแล้ว</button>
-        </div>
-      </div>
-      <ul id="taskList" class="task-list"></ul>
-      <p id="empty" class="empty">ยังไม่มีงานที่แจ้ง</p>
-    </section>
-  </main>
-
-  <script src="app.js"></script>
-</body>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>My Program</title>
+  </head>
+  <body>
+    <p>Program ส่วนตัวของGolf</p>
+    <ul>
+      <li><a href="https://script.google.com/macros/s/AKfycbzNGwPGP_M4UoKoi2Ausr7OPQ4zJ15nAudbSw650T0nF6RlEPE4nwcu6eBWFmtYbRjD/exec">โปรแกรม
+          บันทึกค่าเลือด</a></li>
+      <li><a href="https://script.google.com/macros/s/AKfycbxkD-8cpTELA08VThlRBpWdBANp7kO4rVF4febr5foynnGbFEGrjTWTt95tsMjGhqm3jQ/exec">โปรแกรม
+          จำหน่ายทรัพย์สิน</a></li>
+      <li>โปรแกรม stock ของที่บ้าน</li>
+      <li><a href="https://script.google.com/macros/s/AKfycbwuF3im2CjxKPv79cymRB2DwssguNlQS5U2i0ct49Rtz3AbcxZrmA3DvOYjnj8iGs6TWA/exec">โปรแกรม
+          นันทึกซ่อมรถ</a></li>
+    </ul>
+  </body>
 </html>
